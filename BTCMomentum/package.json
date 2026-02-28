@@ -1,0 +1,28 @@
+{
+  "name": "btcpricemodel",
+  "version": "0.1.0",
+  "description": "BTC 5-minute momentum model — P(Continuation) from 0–2/3 min features",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "tsx tests/features.test.ts && tsx tests/pipeline.test.ts",
+    "backtest": "tsx scripts/backtest.ts",
+    "start": "tsx scripts/run-with-mongo.ts",
+    "run": "tsx scripts/run-with-mongo.ts"
+  },
+  "keywords": ["btc", "momentum", "5min", "continuation"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "mongodb": "^6.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

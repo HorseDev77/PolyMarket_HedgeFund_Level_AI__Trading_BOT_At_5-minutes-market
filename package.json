@@ -1,0 +1,12 @@
+{
+  "name": "kig-ai-bot",
+  "private": true,
+  "scripts": {
+    "install:all": "cd packages/db && npm install && npm run build && cd ../../services/data-collector && npm install && cd ../data-processor && npm install && cd ../wallet-engine && npm install && cd ../feature-engine && npm install",
+    "pm2:start": "pm2 start ecosystem.config.cjs",
+    "pm2:stop": "pm2 stop data-collector data-processor wallet-engine feature-engine dashboard",
+    "pm2:restart": "pm2 restart ecosystem.config.cjs",
+    "pm2:logs": "pm2 logs",
+    "pm2:status": "pm2 list"
+  }
+}

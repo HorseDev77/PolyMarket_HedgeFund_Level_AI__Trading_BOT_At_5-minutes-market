@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>BTC 5m Trading – Service Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>BTC 5m Trading – Service Dashboard</h1>
+  </header>
+  <main>
+    <section class="services-section">
+      <h2>Services status</h2>
+      <p class="last-check">Last checked: <span id="services-last-check">—</span></p>
+      <div id="services-grid" class="services-grid"></div>
+    </section>
+    <section class="wallet-section">
+      <h2>Wallet Engine</h2>
+      <h3>Top wallets by score</h3>
+      <p class="last-check">Wallets with highest score (all time). Last updated: <span id="top-wallets-last-check">—</span></p>
+      <div class="table-wrap">
+        <table id="top-wallets-table">
+          <thead>
+            <tr>
+              <th>Wallet</th>
+              <th>Score</th>
+              <th>Cluster</th>
+              <th>Historical EV</th>
+              <th>Total trades</th>
+              <th>Active</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <h3>Current hot wallets</h3>
+      <p id="hot-market-info" class="market-info"></p>
+      <div class="table-wrap">
+        <table id="hot-wallets-table">
+          <thead>
+            <tr>
+              <th>Wallet</th>
+              <th>Score</th>
+              <th>Side</th>
+              <th>Size</th>
+              <th>Direction contribution</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <p class="last-check">Last updated: <span id="hot-last-check">—</span></p>
+    </section>
+  </main>
+  <div id="toast-container" class="toast-container" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
